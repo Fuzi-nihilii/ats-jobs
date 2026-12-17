@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ats-jobs"
+version = "0.2.0"
+description = "Search jobs across 6 ATS career sites (Greenhouse, Lever, Ashby, Workable, Recruitee, Personio) locally with zero API keys, via CLI or local MCP server."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "hiringdata-io" }]
+keywords = ["jobs", "job-search", "ats", "greenhouse", "lever", "ashby", "workable", "recruitee", "personio", "mcp", "cli"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Topic :: Internet",
+]
+dependencies = []
+
+[project.scripts]
+ats-jobs = "ats_jobs.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/Fuzi-nihilii/ats-jobs"
+"Hosted full index" = "https://apify.com/hiringdata-io/ats-job-search"
+
+[tool.setuptools.packages.find]
+include = ["ats_jobs*"]
