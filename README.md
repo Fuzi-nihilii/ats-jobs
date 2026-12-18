@@ -1,5 +1,7 @@
 # ats-jobs
 
+[![Fuzi-nihilii/ats-jobs MCP server](https://glama.ai/mcp/servers/Fuzi-nihilii/ats-jobs/badges/score.svg)](https://glama.ai/mcp/servers/Fuzi-nihilii/ats-jobs)
+
 Search jobs across 6 ATS career sites (Greenhouse, Lever, Ashby, Workable, Recruitee, Personio) locally with zero API keys, via CLI or local MCP server.
 
 `ats-jobs` reads the public job-board endpoints that companies publish for their own career pages, filters the results on your machine, and prints them as a table, JSON or CSV. It uses only the Python standard library.
