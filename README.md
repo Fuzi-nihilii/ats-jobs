@@ -2,6 +2,8 @@
 
 [![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-fuzi-nihilii-ats-jobs-989217b4/badge.svg)](https://www.tensorblock.co/mcp/servers/github-fuzi-nihilii-ats-jobs-989217b4)
 
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/fuzi-nihilii/ats-jobs)
+
 [![Fuzi-nihilii/ats-jobs MCP server](https://glama.ai/mcp/servers/Fuzi-nihilii/ats-jobs/badges/score.svg)](https://glama.ai/mcp/servers/Fuzi-nihilii/ats-jobs)
 
 Search jobs across 6 ATS career sites (Greenhouse, Lever, Ashby, Workable, Recruitee, Personio) locally with zero API keys, via CLI or local MCP server.
